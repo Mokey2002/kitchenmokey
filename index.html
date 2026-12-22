@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ed">
+  <meta name="description" data-i18n-content="app.description" content="Run your own neighborhood restaurant. Cook orders, earn tips, and grow your kitchen one shift at a time.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title data-i18n="app.title">Mokeys Restaurant</title>
+  <link rel="icon" href="assets/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-chef" viewBox="0 0 24 24"><path d="M6 14a4.5 4.5 0 1 1 1.4-8.8 4.8 4.8 0 0 1 9.2 0A4.5 4.5 0 1 1 18 14v6H6z"/><path d="M6 16.5h12M10 13v3.5m4-3.5v3.5"/></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v19M20 3c-3.2 1.7-5 4.2-5 8v3h5m0-11v19"/></symbol>
+    <symbol id="i-upgrades" viewBox="0 0 24 24"><path d="M3 20h18M5 17v-4h4v4m3 0V9h4v8m3 0V5h3v12M4 8l4-4 3 3 5-5m-4 0h4v4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5h5A4 4 0 0 1 12 8v13a5 5 0 0 0-4-2H3zM21 4.5h-5A4 4 0 0 0 12 8v13a5 5 0 0 1 4-2h5z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9a2.8 2.8 0 1 1 4.4 2.3c-1 .7-1.6 1.2-1.6 2.7m0 3h.01"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.5" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 11h16"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10m2.4-8.2h-3.6a1.6 1.6 0 0 0 0 3.2h2.4a1.6 1.6 0 0 1 0 3.2H9.6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5 19 12 8 18.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5m0-14.2-1.5 1.5M6.4 17.6l-1.5 1.5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6m-6 4h6m-6 4h3"/></symbol>
+    <symbol id="i-stove" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M4 11h16M7 8.5h.01m3 0h.01m3 0h.01m4 0h.01M8 15h8v3H8zM7 6V4m10 2V4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="10" rx="2"/><path d="M9 11V7a3 3 0 0 1 6 0v4m-3 4v2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-7-5-9v4c-1-1-3-4-3-8-4 5-6 9-6 13a7 7 0 0 0 7 7z"/><path d="M10 17c0-1.4 1-3 2-4 1 1 2 2.6 2 4a2 2 0 1 1-4 0z"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-6z"/></symbol>
+    <symbol id="i-tray" viewBox="0 0 24 24"><path d="M3 18h18m-16-2a7 7 0 1 1 14 0M12 7V5"/></symbol>
+  </svg>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#kitchen" aria-label="Mokeys Restaurant kitchen" data-i18n-label="app.home">
+        <img class="brand-mark" src="assets/mokeys-logo.webp" alt="" width="44" height="44">
+        <span class="brand-type"><strong dir="ltr">mokeys<span>.</span></strong><small data-i18n="app.brandSubtitle">Restaurant</small></span>
+      </a>
+      <nav class="navigation" aria-label="Restaurant" data-i18n-label="nav.restaurant">
+        <button type="button" data-view="kitchen" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-kitchen"></use></svg><span data-i18n="nav.kitchen">Kitchen</span><svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+        <button type="button" data-view="upgrades"><svg class="icon" aria-hidden="true"><use href="#i-upgrades"></use></svg><span data-i18n="nav.upgrades">Upgrades</span><svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+        <button type="button" data-view="recipes"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span data-i18n="nav.recipes">Recipe book</span><svg class="icon nav-arrow" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="sidebar-utility help-button" type="button" data-action="help"><svg class="icon" aria-hidden="true"><use href="#i-help"></use></svg><span data-i18n="nav.help">How to play</span></button>
+        <button class="sidebar-utility desktop-sound" type="button" data-action="sound" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-muted"></use></svg><span>Sound off</span></button>
+      </div>
+    </aside>
+    <main id="main" class="main">
+      <header class="toolbar">
+        <div class="breadcrumb"><span class="breadcrumb-root" data-i18n="nav.restaurant">Restaurant</span><svg class="icon breadcrumb-arrow" aria-hidden="true"><use href="#i-chevron"></use></svg><strong id="page-name">Kitchen</strong></div>
+        <a class="mobile-brand" href="#kitchen" aria-label="Mokeys Restaurant kitchen" data-i18n-label="app.home"><img class="brand-mark" src="assets/mokeys-logo.webp" alt="" width="35" height="35"><strong dir="ltr">mokeys<span>.</span></strong></a>
+        <div class="balances">
+          <div class="pill day-pill"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><span id="day-counter">Day 01</span></div>
+          <div class="pill coin-pill" aria-label="Restaurant coins" data-i18n-label="app.coins"><svg class="icon" aria-hidden="true"><use href="#i-coin"></use></svg><strong id="coin-counter">0</strong></div>
+          <label class="language-control icon-button">
+            <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+            <select id="language-select" aria-label="Language" data-i18n-label="app.language">
+              <option value="en" lang="en">English</option>
+              <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+              <option value="hi" lang="hi">हिन्दी</option>
+              <option value="es" lang="es">Español</option>
+              <option value="ar" lang="ar">العربية</option>
+              <option value="fr" lang="fr">Français</option>
+              <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
+            </select>
+          </label>
+          <button class="mobile-sound icon-button" type="button" data-action="sound" aria-label="Sound off" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-muted"></use></svg></button>
+        </div>
+      </header>
+
+      <section data-page="kitchen" aria-label="Kitchen" data-i18n-label="nav.kitchen">
+        <div class="hero" id="restaurant-hero" data-phase="ready" data-decor="0">
+          <div class="hero-copy" id="opening-hero">
+            <p class="hero-status"><svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg><span id="opening-status">Before opening</span></p>
+            <h1><span data-i18n="hero.title.first">Mokeys</span><br><span data-i18n="hero.title.second">Restaurant</span></h1>
+            <p class="hero-description" data-i18n="hero.description">Cook the orders. Build your restaurant.</p>
+            <div class="hero-actions">
+              <button class="button button-red open-button" type="button" data-action="start"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg><span data-i18n="hero.open">Open restaurant</span></button>
+              <span class="shift-length"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="hero.duration">~3 min shift</span></span>
+            </div>
+          </div>
+          <div class="hero-copy active-copy" id="active-hero" hidden></div>
+          <div class="hero-copy closing-copy" id="closing-hero" hidden></div>
+          <div class="hero-art" id="hero-art">
+            <div id="restaurant-scene" class="restaurant-scene" aria-label="3D view of your restaurant" data-i18n-label="app.scene"></div>
+            <span class="scene-caption" id="scene-caption">Neighborhood Diner</span>
+          </div>
+        </div>
+
+        <aside class="ad-banner" id="ad-banner" aria-label="Advertisement" data-i18n-label="ad.bannerLabel" hidden></aside>
+
+        <div class="workbench" id="workbench">
+          <section class="work-area" aria-labelledby="kitchen-title">
+            <div class="section-heading">
+              <div><h2 id="kitchen-title" tabindex="-1" data-i18n="kitchen.title">The kitchen</h2><p id="kitchen-description">Your menu and cooking stations.</p></div>
+              <button class="text-button recipe-link" type="button" data-view="recipes"><span data-i18n="nav.recipes">Recipe book</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+            <div class="panel kitchen-panel">
+              <div id="menu-area">
+                <div class="panel-caption"><h3 data-i18n="kitchen.menu">On the menu</h3><span id="menu-count" class="quiet-badge"></span></div>
+                <div id="menu" class="menu-grid"></div>
+              </div>
+              <section id="ingredient-prep" class="ingredient-prep" aria-labelledby="prep-dish-title" hidden></section>
+              <div class="station-area">
+                <div class="panel-caption"><h3 data-i18n="kitchen.stations">Cooking stations</h3><span id="station-count" class="quiet-badge"></span></div>
+                <div id="stations" class="stations"></div>
+              </div>
+            </div>
+          </section>
+          <section class="ticket-area" aria-labelledby="ticket-title">
+            <div class="section-heading"><div><h2 id="ticket-title" data-i18n="tickets.title">Order tickets</h2><p id="ticket-description">Upcoming customer orders.</p></div></div>
+            <div class="panel tickets-panel" id="tickets"></div>
+            <div id="prep-perk"></div>
+          </section>
+        </div>
+      </section>
+
+      <section data-page="upgrades" aria-labelledby="upgrades-title" hidden>
+        <div class="page-intro"><h1 id="upgrades-title" data-i18n="nav.upgrades">Upgrades</h1><p data-i18n="upgrades.intro">Put your shift earnings back into your restaurant.</p></div>
+        <div class="catalog-grid" id="upgrade-grid"></div>
+      </section>
+      <section data-page="recipes" aria-labelledby="recipes-title" hidden>
+        <div class="page-intro"><h1 id="recipes-title" data-i18n="nav.recipes">Recipe book</h1><p data-i18n="recipes.intro">See what’s on the menu and what you can unlock as the restaurant grows.</p></div>
+        <div class="catalog-grid" id="recipe-grid"></div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="help-dialog" class="help-dialog" aria-labelledby="help-title">
+    <div class="dialog-top"><span class="dialog-icon"><svg class="icon" aria-hidden="true"><use href="#i-chef"></use></svg></span><button class="icon-button" type="button" data-action="close-help" aria-label="Close help" data-i18n-label="help.close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+    <h2 id="help-title" data-i18n="nav.help">How to play</h2>
+    <ol class="help-steps">
+      <li><strong data-i18n="help.open.title">Open your restaurant.</strong> <span data-i18n="help.open.body">The waiter visits each guest and brings their order to Mokey. The ticket timer shows how long the guest will wait.</span></li>
+      <li><strong data-i18n="help.pick.title">Pick a dish.</strong> <span data-i18n="help.pick.body">Match a ticket to a highlighted dish to start cooking on an available stove.</span></li>
+      <li><strong data-i18n="help.serve.title">Serve it hot.</strong> <span data-i18n="help.serve.body">Tap a ready stove to serve the oldest matching ticket. Clear burned food to free up the stove.</span></li>
+      <li><strong data-i18n="help.grow.title">Grow the business.</strong> <span data-i18n="help.grow.body">Spend your coins on kitchen upgrades between shifts. Extra ad rewards are optional.</span></li>
+    </ol>
+    <button class="button button-green" type="button" data-action="close-help" data-i18n="help.back">Back to the restaurant</button>
+    <button class="text-button privacy-button" type="button" data-action="ad-privacy" data-i18n="ad.privacy" hidden>Ad privacy choices</button>
+  </dialog>
+</body>
+</html>

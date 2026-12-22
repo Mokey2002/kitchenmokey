@@ -1,0 +1,3 @@
+"game.loading" = "Ouverture du restaurant…";
+"game.loadError" = "Le restaurant n’a pas pu ouvrir. Fermez l’application, puis réessayez.";
+"ads.bannerLabel" = "Publicité";

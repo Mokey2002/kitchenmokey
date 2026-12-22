@@ -1,0 +1,26 @@
+# Mokeys Restaurant for iOS
+
+The Xcode project runs the same game on iPhone and iPad with iOS 16 or later. It packages the web and 3D assets at build time. Restaurant progress stays on the device, and the game is playable offline.
+
+The game offers English, Simplified Chinese, Hindi, Spanish, Arabic, French, and Brazilian Portuguese. It starts in the iOS app language when supported, and players can choose a different game language in the game. Native startup messages follow the iOS app language.
+
+## Run in Xcode
+
+1. Keep the `ios` folder with the rest of the project and open `ios/MokeysRestaurant.xcodeproj` in Xcode 16 or later.
+2. Select the **MokeysRestaurant** scheme and an iPhone or iPad simulator, then press **Run**.
+3. For a physical device, select your Apple development team and set a bundle identifier you control under **Signing & Capabilities**.
+
+The shared scheme runs with the Debug configuration in Xcode. Debug uses Google's sample banner and rewarded ad units for testing. The game remains playable offline.
+
+## AdMob placements
+
+The Xcode target includes the Google Mobile Ads and User Messaging Platform Swift packages. The Release configuration reads the Mokeys Restaurant app ID and ad unit IDs from `MokeysRestaurant/Settings.xcconfig`. Codemagic can archive the shared `MokeysRestaurant` scheme with those settings.
+
+| AdMob unit | Format | Placement |
+| --- | --- | --- |
+| `mokey1` | Rewarded | Optional double tips and prep cook |
+| `mokey2` | Adaptive banner | Between shifts |
+
+Use a registered AdMob test device to verify both formats in a Release or TestFlight build. If a build needs different Release IDs, put the overrides in the ignored `MokeysRestaurant/Local.xcconfig` file.
+
+The app requests non-personalized ads and uses Google's User Messaging Platform for consent and privacy choices. The banner has its own space below the game between shifts. The app grants optional rewards after the SDK reports completion. [AdMob iOS setup](https://developers.google.com/admob/ios/quick-start) · [Banner ads](https://developers.google.com/admob/ios/banner) · [Rewarded ads](https://developers.google.com/admob/ios/rewarded) · [Privacy](https://developers.google.com/admob/ios/privacy)

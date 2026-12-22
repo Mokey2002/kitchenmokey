@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000011 /* AppDelegate.swift */; };
+		100000000000000000000002 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000012 /* GameViewController.swift */; };
+		100000000000000000000003 /* GameServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000013 /* GameServer.swift */; };
+		100000000000000000000004 /* NativeAdBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000014 /* NativeAdBridge.swift */; };
+		100000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000015 /* Assets.xcassets */; };
+		100000000000000000000006 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000061 /* Localizable.strings */; };
+		100000000000000000000007 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 100000000000000000000083 /* GoogleMobileAds */; };
+		100000000000000000000008 /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = 100000000000000000000084 /* GoogleUserMessagingPlatform */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		100000000000000000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		100000000000000000000012 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		100000000000000000000013 /* GameServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameServer.swift; sourceTree = "<group>"; };
+		100000000000000000000014 /* NativeAdBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAdBridge.swift; sourceTree = "<group>"; };
+		100000000000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		100000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		100000000000000000000017 /* Settings.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Settings.xcconfig; sourceTree = "<group>"; };
+		100000000000000000000018 /* MokeysRestaurant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MokeysRestaurant.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		100000000000000000000071 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		100000000000000000000072 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		100000000000000000000073 /* hi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hi; path = hi.lproj/Localizable.strings; sourceTree = "<group>"; };
+		100000000000000000000074 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		100000000000000000000075 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		100000000000000000000076 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		100000000000000000000077 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		100000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000007 /* GoogleMobileAds in Frameworks */,
+				100000000000000000000008 /* GoogleUserMessagingPlatform in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000031 = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000032 /* MokeysRestaurant */,
+				100000000000000000000033 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000032 /* MokeysRestaurant */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000011 /* AppDelegate.swift */,
+				100000000000000000000012 /* GameViewController.swift */,
+				100000000000000000000013 /* GameServer.swift */,
+				100000000000000000000014 /* NativeAdBridge.swift */,
+				100000000000000000000015 /* Assets.xcassets */,
+				100000000000000000000016 /* Info.plist */,
+				100000000000000000000017 /* Settings.xcconfig */,
+				100000000000000000000061 /* Localizable.strings */,
+			);
+			path = MokeysRestaurant;
+			sourceTree = "<group>";
+		};
+		100000000000000000000033 /* Products */ = {
+			isa = PBXGroup;
+			children = (100000000000000000000018 /* MokeysRestaurant.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000041 /* MokeysRestaurant */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000054 /* Build configuration list for PBXNativeTarget */;
+			buildPhases = (
+				100000000000000000000022 /* Sources */,
+				100000000000000000000021 /* Frameworks */,
+				100000000000000000000023 /* Resources */,
+				100000000000000000000024 /* Bundle Restaurant Game */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = MokeysRestaurant;
+			packageProductDependencies = (
+				100000000000000000000083 /* GoogleMobileAds */,
+				100000000000000000000084 /* GoogleUserMessagingPlatform */,
+			);
+			productName = MokeysRestaurant;
+			productReference = 100000000000000000000018 /* MokeysRestaurant.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000042 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					100000000000000000000041 = {CreatedOnToolsVersion = 16.0; };
+				};
+			};
+			buildConfigurationList = 100000000000000000000053 /* Build configuration list for PBXProject */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, "zh-Hans", hi, es, ar, fr, "pt-BR",);
+			mainGroup = 100000000000000000000031;
+			packageReferences = (
+				100000000000000000000081 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				100000000000000000000082 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */,
+			);
+			productRefGroup = 100000000000000000000033 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (100000000000000000000041 /* MokeysRestaurant */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		100000000000000000000023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000005 /* Assets.xcassets in Resources */,
+				100000000000000000000006 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		100000000000000000000024 /* Bundle Restaurant Game */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = (
+				"$(SRCROOT)/../index.html",
+				"$(SRCROOT)/../styles.css",
+				"$(SRCROOT)/../app.js",
+				"$(SRCROOT)/../game.js",
+				"$(SRCROOT)/../rewarded-ads.js",
+				"$(SRCROOT)/../banner-ads.js",
+				"$(SRCROOT)/../i18n.js",
+				"$(SRCROOT)/../scene.js",
+				"$(SRCROOT)/../manifest.webmanifest",
+				"$(SRCROOT)/../sw.js",
+				"$(SRCROOT)/../assets",
+			);
+			name = "Bundle Restaurant Game";
+			outputPaths = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Game",);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\ngame_source=\"$SRCROOT/..\"\ngame_output=\"$SCRIPT_OUTPUT_FILE_0\"\n/bin/mkdir -p \"$game_output/assets\"\nfor game_file in index.html styles.css app.js game.js rewarded-ads.js banner-ads.js i18n.js scene.js manifest.webmanifest sw.js; do\n    /usr/bin/install -m 644 \"$game_source/$game_file\" \"$game_output/$game_file\"\ndone\n/usr/bin/rsync -a --delete --chmod=D755,F644 \"$game_source/assets/\" \"$game_output/assets/\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100000000000000000000022 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* AppDelegate.swift in Sources */,
+				100000000000000000000002 /* GameViewController.swift in Sources */,
+				100000000000000000000003 /* GameServer.swift in Sources */,
+				100000000000000000000004 /* NativeAdBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		100000000000000000000061 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				100000000000000000000071 /* en */,
+				100000000000000000000072 /* zh-Hans */,
+				100000000000000000000073 /* hi */,
+				100000000000000000000074 /* es */,
+				100000000000000000000075 /* ar */,
+				100000000000000000000076 /* fr */,
+				100000000000000000000077 /* pt-BR */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		100000000000000000000051 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		100000000000000000000052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		100000000000000000000055 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 100000000000000000000017 /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MokeysRestaurant/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				MOKEYS_ADMOB_BANNER_UNIT_ID = "ca-app-pub-3940256099942544/2435281174";
+				MOKEYS_ADMOB_REWARDED_UNIT_ID = "ca-app-pub-3940256099942544/1712485313";
+				PRODUCT_BUNDLE_IDENTIFIER = app.mokeys.restaurant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		100000000000000000000056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 100000000000000000000017 /* Settings.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MokeysRestaurant/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.mokeys.restaurant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000000000000000000053 /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (100000000000000000000051 /* Debug */, 100000000000000000000052 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		100000000000000000000054 /* Build configuration list for PBXNativeTarget */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (100000000000000000000055 /* Debug */, 100000000000000000000056 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		100000000000000000000081 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = { kind = exactVersion; version = 13.13.0; };
+		};
+		100000000000000000000082 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git";
+			requirement = { kind = exactVersion; version = 3.1.0; };
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		100000000000000000000083 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 100000000000000000000081 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		100000000000000000000084 /* GoogleUserMessagingPlatform */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 100000000000000000000082 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */;
+			productName = GoogleUserMessagingPlatform;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 100000000000000000000042 /* Project object */;
+}

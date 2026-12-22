@@ -1,0 +1,7 @@
+// The Xcode Debug configuration overrides the ad units with Google's test units.
+MOKEYS_ADMOB_APP_ID = ca-app-pub-2600074609293405~2352852970
+// mokey1
+MOKEYS_ADMOB_REWARDED_UNIT_ID = ca-app-pub-2600074609293405/6672381093
+// mokey2
+MOKEYS_ADMOB_BANNER_UNIT_ID = ca-app-pub-2600074609293405/7484926000
+#include? "Local.xcconfig"

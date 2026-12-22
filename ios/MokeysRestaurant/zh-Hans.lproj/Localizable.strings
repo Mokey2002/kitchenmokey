@@ -1,0 +1,3 @@
+"game.loading" = "正在开启餐厅…";
+"game.loadError" = "餐厅未能开启。请关闭应用后重试。";
+"ads.bannerLabel" = "广告";
