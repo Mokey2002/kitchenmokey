@@ -97,6 +97,8 @@ export default {
   'help.grow.title': "Développez votre restaurant.",
   'help.grow.body': "Entre les services, dépensez vos pièces pour améliorer votre cuisine. Les récompenses publicitaires sont facultatives.",
   'help.back': "Retour au restaurant",
+  'help.supportLink': 'Assistance du jeu',
+  'help.privacyPolicy': 'Politique de confidentialité',
   'ad.privacy': "Confidentialité des annonces",
   'ad.opening': "Chargement de la pub…",
   'ad.watch': "Voir la pub",

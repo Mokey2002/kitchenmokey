@@ -97,6 +97,8 @@ export default {
   'help.grow.title': "Faça seu negócio crescer.",
   'help.grow.body': "Use suas moedas para melhorar a cozinha entre os turnos. As recompensas por assistir a anúncios são opcionais.",
   'help.back': "Voltar ao restaurante",
+  'help.supportLink': 'Suporte do jogo',
+  'help.privacyPolicy': 'Política de privacidade',
   'ad.privacy': "Privacidade dos anúncios",
   'ad.opening': "Abrindo anúncio…",
   'ad.watch': "Ver anúncio",

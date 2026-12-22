@@ -97,6 +97,8 @@ export default {
   'help.grow.title': 'Grow the business.',
   'help.grow.body': 'Spend your coins on kitchen upgrades between shifts. Extra ad rewards are optional.',
   'help.back': 'Back to the restaurant',
+  'help.supportLink': 'Game support',
+  'help.privacyPolicy': 'Privacy policy',
   'ad.privacy': 'Ad privacy choices',
   'ad.opening': 'Opening ad…',
   'ad.watch': 'Watch ad',

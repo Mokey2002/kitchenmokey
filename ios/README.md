@@ -18,6 +18,8 @@ Run the **Mokeys Restaurant iOS** workflow defined in the root `codemagic.yaml`.
 
 The workflow archives the shared `MokeysRestaurant` scheme in Release and uploads the signed IPA to App Store Connect. Submit the tested build for App Review from App Store Connect.
 
+Use the public [Marketing URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/), [Privacy Policy URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/privacy/), and [Support URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/support/) in App Store Connect. The developer website also serves [app-ads.txt](https://mokeys-restaurant.divineechidna6.chatgpt.site/app-ads.txt) for AdMob verification.
+
 ## AdMob placements
 
 The Xcode target includes the Google Mobile Ads and User Messaging Platform Swift packages. The Release configuration reads the Mokeys Restaurant app ID and ad unit IDs from `MokeysRestaurant/Settings.xcconfig`. Codemagic can archive the shared `MokeysRestaurant` scheme with those settings.

@@ -1,5 +1,5 @@
 const cachePrefix = 'mokeys-restaurant-';
-const currentCache = cachePrefix + '3';
+const currentCache = cachePrefix + '4';
 const files = [
   './', './index.html', './app.js', './game.js', './scene.js', './rewarded-ads.js',
   './banner-ads.js', './i18n.js',

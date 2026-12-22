@@ -97,6 +97,8 @@ export default {
   'help.grow.title': 'Haz crecer tu negocio.',
   'help.grow.body': 'Entre turnos, usa tus monedas para mejorar la cocina. Puedes ver anuncios si quieres ganar recompensas extra.',
   'help.back': 'Volver al restaurante',
+  'help.supportLink': 'Ayuda del juego',
+  'help.privacyPolicy': 'Política de privacidad',
   'ad.privacy': 'Privacidad de los anuncios',
   'ad.opening': 'Abriendo anuncio…',
   'ad.watch': 'Ver anuncio',

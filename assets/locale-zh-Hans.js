@@ -97,6 +97,8 @@ export default {
   'help.grow.title': '把生意做大。',
   'help.grow.body': '打烊后，可以花金币升级厨房。想领取额外奖励时，可以选择观看广告。',
   'help.back': '返回餐厅',
+  'help.supportLink': '游戏支持',
+  'help.privacyPolicy': '隐私政策',
   'ad.privacy': '广告隐私设置',
   'ad.opening': '正在打开广告…',
   'ad.watch': '观看广告',

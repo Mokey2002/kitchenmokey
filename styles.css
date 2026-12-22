@@ -230,6 +230,8 @@ p, h1, h2, h3, h4 { margin: 0; }
 .help-steps li { margin-bottom: 10px; }
 .help-steps strong { color: var(--ink); }
 .privacy-button { display: block; margin-top: 8px; }
+.help-links { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 14px; margin-top: 12px; padding-top: 6px; border-top: 1px solid var(--line); }
+.help-links .text-button { white-space: normal; text-align: start; }
 .reward-dialog__label { background: #f7eacb; color: #754f1f; padding: 4px 8px; border-radius: 5px; width: fit-content; font-size: 11px; font-weight: 750; margin-bottom: 9px; }
 .reward-dialog__title { font: 800 31px/1 var(--display); letter-spacing: -.05em; }
 .reward-dialog__copy, .reward-dialog__countdown { margin: 10px 0; color: var(--muted); font-size: 14px; }

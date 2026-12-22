@@ -97,6 +97,8 @@ export default {
   'help.grow.title': 'طوّر مطعمك.',
   'help.grow.body': 'أنفق عملاتك على تحسينات المطبخ بين الورديات. مكافآت الإعلانات الإضافية اختيارية.',
   'help.back': 'العودة إلى المطعم',
+  'help.supportLink': 'دعم اللعبة',
+  'help.privacyPolicy': 'سياسة الخصوصية',
   'ad.privacy': 'خيارات خصوصية الإعلانات',
   'ad.opening': 'جارٍ فتح الإعلان…',
   'ad.watch': 'شاهد الإعلان',
