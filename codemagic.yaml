@@ -1,0 +1,33 @@
+workflows:
+  mokeys-ios:
+    name: Mokeys Restaurant iOS
+    instance_type: mac_mini_m2
+
+    integrations:
+      app_store_connect: "Flip Streets Signing"
+
+    environment:
+      xcode: "26.5"
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.mokey2002.mokeyskitchen
+
+    scripts:
+      - name: Apply App Store signing
+        script: xcode-project use-profiles --project ios/MokeysRestaurant.xcodeproj
+
+      - name: Build the release IPA
+        script: |
+          xcode-project build-ipa \
+            --project ios/MokeysRestaurant.xcodeproj \
+            --scheme MokeysRestaurant \
+            --config Release \
+            --archive-xcargs "CURRENT_PROJECT_VERSION=$BUILD_NUMBER"
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_app_store: false

@@ -12,6 +12,12 @@ The game offers English, Simplified Chinese, Hindi, Spanish, Arabic, French, and
 
 The shared scheme runs with the Debug configuration in Xcode. Debug uses Google's sample banner and rewarded ad units for testing. The game remains playable offline.
 
+## Build and upload with Codemagic
+
+Run the **Mokeys Restaurant iOS** workflow defined in the root `codemagic.yaml`. In the same Codemagic team, use the **Flip Streets Signing** App Store Connect integration and an Apple Distribution certificate with a matching App Store provisioning profile for `com.mokey2002.mokeyskitchen`.
+
+The workflow archives the shared `MokeysRestaurant` scheme in Release and uploads the signed IPA to App Store Connect. Submit the tested build for App Review from App Store Connect.
+
 ## AdMob placements
 
 The Xcode target includes the Google Mobile Ads and User Messaging Platform Swift packages. The Release configuration reads the Mokeys Restaurant app ID and ad unit IDs from `MokeysRestaurant/Settings.xcconfig`. Codemagic can archive the shared `MokeysRestaurant` scheme with those settings.
