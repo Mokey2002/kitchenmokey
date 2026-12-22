@@ -164,7 +164,7 @@
 			outputPaths = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Game",);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -eu\ngame_source=\"$SRCROOT/..\"\ngame_output=\"$SCRIPT_OUTPUT_FILE_0\"\n/bin/mkdir -p \"$game_output/assets\"\nfor game_file in index.html styles.css app.js game.js rewarded-ads.js banner-ads.js i18n.js scene.js manifest.webmanifest sw.js; do\n    /usr/bin/install -m 644 \"$game_source/$game_file\" \"$game_output/$game_file\"\ndone\n/usr/bin/rsync -a --delete --chmod=D755,F644 \"$game_source/assets/\" \"$game_output/assets/\"\n";
+			shellScript = "set -eu\ngame_source=\"$SRCROOT/..\"\ngame_output=\"$SCRIPT_OUTPUT_FILE_0\"\n/bin/mkdir -p \"$game_output/assets\"\nfor game_file in index.html styles.css app.js game.js rewarded-ads.js banner-ads.js i18n.js scene.js manifest.webmanifest sw.js; do\n    /usr/bin/install -m 644 \"$game_source/$game_file\" \"$game_output/$game_file\"\ndone\n/usr/bin/rsync -a --delete \"$game_source/assets/\" \"$game_output/assets/\"\n/bin/chmod -R u=rwX,go=rX \"$game_output/assets\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
