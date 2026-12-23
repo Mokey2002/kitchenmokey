@@ -18,6 +18,8 @@ Run the **Mokeys Restaurant iOS** workflow defined in the root `codemagic.yaml`.
 
 The workflow archives the shared `MokeysRestaurant` scheme in Release and uploads the signed IPA to App Store Connect. Submit the tested build for App Review from App Store Connect.
 
+The app hosts the game files bundled in the IPA on the device at `127.0.0.1` so it can start offline. The App Transport Security exception is scoped to that loopback address. If the game shows a launch error, the line below the message identifies the failing stage and error code.
+
 Use the public [Marketing URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/), [Privacy Policy URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/privacy/), and [Support URL](https://mokeys-restaurant.divineechidna6.chatgpt.site/support/) in App Store Connect. The developer website also serves [app-ads.txt](https://mokeys-restaurant.divineechidna6.chatgpt.site/app-ads.txt) for AdMob verification.
 
 ## AdMob placements

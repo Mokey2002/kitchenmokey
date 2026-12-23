@@ -74,11 +74,6 @@ final class GameViewController: UIViewController, WKNavigationDelegate {
         view.addSubview(spinner)
 
         errorLabel.numberOfLines = 0
-        errorLabel.text = NSLocalizedString(
-            "game.loadError",
-            value: "The restaurant couldn’t open. Close the app and try again.",
-            comment: "Game startup failure"
-        )
         errorLabel.textAlignment = .center
         errorLabel.textColor = .label
         errorLabel.font = .preferredFont(forTextStyle: .headline)
@@ -106,9 +101,9 @@ final class GameViewController: UIViewController, WKNavigationDelegate {
                 self.errorLabel.isHidden = true
                 self.spinner.startAnimating()
                 self.webView.load(URLRequest(url: GameServer.origin))
-            }, failed: { [weak self] in self?.showLoadError() })
+            }, failed: { [weak self] error in self?.showLoadError(error, stage: "Listener") })
         } catch {
-            showLoadError()
+            showLoadError(error, stage: "Setup")
         }
     }
 
@@ -144,16 +139,29 @@ final class GameViewController: UIViewController, WKNavigationDelegate {
         errorLabel.isHidden = true
     }
 
+    func webView(
+        _ webView: WKWebView,
+        decidePolicyFor response: WKNavigationResponse,
+        decisionHandler: @escaping (WKNavigationResponsePolicy) -> Void
+    ) {
+        if response.isForMainFrame, let http = response.response as? HTTPURLResponse, http.statusCode >= 400 {
+            showLoadError(NSError(domain: "HTTP", code: http.statusCode), stage: "Game files")
+            decisionHandler(.cancel)
+            return
+        }
+        decisionHandler(.allow)
+    }
+
     func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
         ads?.setBannerVisible(false)
     }
 
     func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
-        if (error as NSError).code != NSURLErrorCancelled { showLoadError() }
+        reportNavigationError(error)
     }
 
     func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
-        if (error as NSError).code != NSURLErrorCancelled { showLoadError() }
+        reportNavigationError(error)
     }
 
     func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
@@ -206,9 +214,24 @@ final class GameViewController: UIViewController, WKNavigationDelegate {
         }
     }
 
-    private func showLoadError() {
+    private func reportNavigationError(_ error: Error) {
+        let issue = error as NSError
+        guard issue.domain != NSURLErrorDomain || issue.code != NSURLErrorCancelled else { return }
+        showLoadError(issue, stage: "WebKit")
+    }
+
+    private func showLoadError(_ error: Error, stage: String) {
+        let issue = error as NSError
+        let message = NSLocalizedString(
+            "game.loadError",
+            value: "The restaurant couldn’t open. Close the app and try again.",
+            comment: "Game startup failure"
+        )
+        let detail = "\(stage) · \(issue.domain) \(issue.code)"
+        NSLog("Mokeys Restaurant launch error: %@", detail)
         ads?.setBannerVisible(false)
         spinner.stopAnimating()
+        errorLabel.text = "\(message)\n\n\(detail)"
         errorLabel.isHidden = false
     }
 }

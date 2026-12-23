@@ -35,15 +35,19 @@ final class GameServer {
 
     init() throws {
         guard let resourceURL = Bundle.main.resourceURL else { throw CocoaError(.fileNoSuchFile) }
-        resources = resourceURL.appendingPathComponent("Game", isDirectory: true)
+        let gameDirectory = resourceURL.appendingPathComponent("Game", isDirectory: true)
+        guard FileManager.default.isReadableFile(atPath: gameDirectory.appendingPathComponent("index.html").path) else {
+            throw CocoaError(.fileReadNoSuchFile)
+        }
+        resources = gameDirectory
 
         let parameters = NWParameters.tcp
         let port = NWEndpoint.Port(rawValue: Self.port)!
         parameters.requiredLocalEndpoint = .hostPort(host: "127.0.0.1", port: port)
-        listener = try NWListener(using: parameters, on: port)
+        listener = try NWListener(using: parameters)
     }
 
-    func start(ready: @escaping @MainActor () -> Void, failed: @escaping @MainActor () -> Void) {
+    func start(ready: @escaping @MainActor () -> Void, failed: @escaping @MainActor (NWError) -> Void) {
         listener.newConnectionHandler = { [weak self] connection in
             guard let self else { return connection.cancel() }
             self.accept(connection)
@@ -51,7 +55,7 @@ final class GameServer {
         listener.stateUpdateHandler = { state in
             switch state {
             case .ready: DispatchQueue.main.async { ready() }
-            case .failed, .waiting: DispatchQueue.main.async { failed() }
+            case .failed(let error), .waiting(let error): DispatchQueue.main.async { failed(error) }
             default: break
             }
         }
